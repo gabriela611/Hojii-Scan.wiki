@@ -1,1 +1,2 @@
-Welcome to the EAFIT-ING.-SOFTWARE-RETO-2 wiki!
+### Weekly Meetings
+- [Weekly 1: 2025‐01‐28](Weekly-1)
