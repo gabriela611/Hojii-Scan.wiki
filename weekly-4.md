@@ -1,27 +1,23 @@
-# Maria Alejandra Ocampo  
-## What did you do last week? 
- 
-## What will you do this week? 
+# María Alejandra Ocampo
 
-## Is there an obstacle?
+## ¿Qué hiciste la semana pasada?
+## ¿Qué harás esta semana?
+## ¿Hay algún obstáculo?
 
-# Juan Jose Rodríguez  
-## What did you do last week? 
- 
-## What will you do this week? 
+# Juan José Rodríguez  
 
-## Is there an obstacle?
+## ¿Qué hiciste la semana pasada?
+## ¿Qué harás esta semana?
+## ¿Hay algún obstáculo?
 
 # Juan Esteban Alzate Ospina
-## What did you do last week? 
- 
-## What will you do this week? 
 
-## Is there an obstacle?
+## ¿Qué hiciste la semana pasada?
+## ¿Qué harás esta semana?
+## ¿Hay algún obstáculo?
 
 # Gabriela Sanabria
-## What did you do last week? 
- 
-## What will you do this week? 
 
-## Is there an obstacle?
+## ¿Qué hiciste la semana pasada?
+## ¿Qué harás esta semana?
+## ¿Hay algún obstáculo?
