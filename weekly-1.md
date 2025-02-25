@@ -27,5 +27,8 @@ Existen algunas dudas respecto a la ejecución de ciertas tareas y a la selecci�
 # Gabriela Sanabria
 
 ## ¿Qué hiciste la semana pasada?
+Discutir con el equipo acerca del reto, acordando crear propuestas de solución para empezar a desarrollar.
 ## ¿Qué harás esta semana?
+Escoger la propuesta en la que no s basaremos para el desarrollo del proyecto. Hablaremos con el monitor para tener una guía y correcciones de nuestra solución.
 ## ¿Hay algún obstáculo?
+Tenemos poco conocimiento sobre las tecnologías ideales para el proyecto.
