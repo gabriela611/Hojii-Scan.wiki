@@ -27,8 +27,11 @@ Aún no hemos definido completamente las tecnologías que emplearemos, lo que ha
 # Gabriela Sanabria
 
 ## ¿Qué hiciste la semana pasada?
+Me reuní con el equipo y el monitor de la materia para revisar nuestra solución. Definimos los detalles para estructurar correctamente la propuesta. Dividimos las tareas para la entrega 1.
 ## ¿Qué harás esta semana?
+Crearé los mockups siguiendo la descripción de nuestra propuesta, siguiendo la guía de marca y sugerencias del cliente. Agregaré las historias de usuario  en conjutno con el equipo al repositorio en el formato adecuado.
 ## ¿Hay algún obstáculo?
+El diseño de los mockups no estaba definido, debo crearlo desde cero.
 
 ## Prueba de la reunión:
 ![image](https://github.com/user-attachments/assets/f3f6bce6-dbf4-49ab-9266-3a0c812a359b)
