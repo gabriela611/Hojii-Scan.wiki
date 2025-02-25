@@ -1,8 +1,13 @@
 # María Alejandra Ocampo
 
 ## ¿Qué hiciste la semana pasada?
+Me reuní con mi equipo para definir los detalles clave de nuestra solución y organizamos una sesión con el monitor de la materia para recibir su retroalimentación sobre nuestra propuesta.
+
 ## ¿Qué harás esta semana?
+Se realizará la entrega 1, presentaremos nuestro avance al product owner para obtener su retroalimentación y ajustar lo necesario antes de continuar con el desarrollo del proyecto.
+
 ## ¿Hay algún obstáculo?
+Aún no hemos definido completamente las tecnologías que emplearemos, lo que ha dificultado la incorporación de estos detalles en los diagramas de la entrega inicial. 
 
 # Juan José Rodríguez  
 
