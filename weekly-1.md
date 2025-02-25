@@ -1,8 +1,13 @@
 # María Alejandra Ocampo
 
 ## ¿Qué hiciste la semana pasada?
+Inicié conversaciones con el equipo sobre el reto que elegimos abordar, explorando diferentes ideas para estructurar una propuesta de solución clara y viable para el desarrollo del aplicativo. 
+
 ## ¿Qué harás esta semana?
+Junto con el equipo, definiremos la propuesta de solución definitiva y la presentaremos al monitor de la materia para recibir retroalimentación. Además, comenzaremos a analizar cómo podríamos llevarla a cabo en términos de implementación.
+
 ## ¿Hay algún obstáculo?
+Existen algunas dudas respecto a la ejecución de ciertas tareas y a la selección de las tecnologías más adecuadas para la implementación del proyecto.
 
 # Juan José Rodríguez  
 
