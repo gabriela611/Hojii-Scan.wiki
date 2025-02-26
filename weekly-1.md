@@ -21,9 +21,11 @@ Existen algunas dudas respecto a la ejecución de ciertas tareas y a la selecci�
 # Juan Esteban Alzate Ospina
 
 ## ¿Qué hiciste la semana pasada?
+Discutir sobre el reto elegido algunas soluciones simples y pues una conversacion breve para empezar a aterrizar la ide
 ## ¿Qué harás esta semana?
+Abordaremos como vamos a desarrollar el proyecto y hablaremos con nuestro product owner para que nos ayude a centrar mas esta idea de desarrollo
 ## ¿Hay algún obstáculo?
-
+Aun nos sentimos un poco crudos encuanto al desarrollo de tecnologias y como implementarlas entonces sera un gran reto para este proyecto
 # Gabriela Sanabria
 
 ## ¿Qué hiciste la semana pasada?
