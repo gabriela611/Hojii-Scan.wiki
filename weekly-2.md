@@ -21,8 +21,11 @@ Aún no hemos definido completamente las tecnologías que emplearemos, lo que ha
 # Juan Esteban Alzate Ospina
 
 ## ¿Qué hiciste la semana pasada?
+Nos reunimos con el agente de magneto para recibir sus recomendaciones respecto a nuestro proyecto y posibles alternativas de desarrollo
 ## ¿Qué harás esta semana?
+Vamos a empezar la entrega 1 y asignar las tareas y equipos de trabajo para el desarrollo del proyecto para poder llevarlo a cabo de manera organizada
 ## ¿Hay algún obstáculo?
+Los parciales y las cargas de otras materias quiazas puedan entorpecer muchas veces el correcto flujo del proyecto
 
 # Gabriela Sanabria
 
