@@ -106,7 +106,7 @@ La plataforma **Hojii Scan** digitaliza hojas de vida mediante PDF, imágenes co
 
 ### Backlog de Producto y Sprint Backlog
 
-Captura de pantalla de las 20 historias de usuario.
+Captura de pantalla de las 20 historias de usuario (ya se encuentran en el backlog)
 
 ## Sketches Iniciales
 
