@@ -1,10 +1,15 @@
 # Welcome to the Hojii-Scan wiki!
 
-## Deliverables
+## Entregables
 
 1. [Entrega 1: Desarrollo del Sistema, Scanner de Hojas de Vida](Entregable-1)
 
-### Weekly Meetings
+## Planner
+
+- [Planner de tareas](https://planner.cloud.microsoft/webui/plan/JoKFUcJhpk2C24FlFQWRE2QAG2uu/view/board?tid=99f7b55e-9cbe-467b-8143-919782918afb)
+
+### Weeklys
+
 - [Weekly 1: ](Weekly-1)
 - [Weekly 2: ](Weekly-2)
 - [Weekly 3: ](Weekly-3)
