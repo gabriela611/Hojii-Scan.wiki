@@ -102,7 +102,7 @@ La plataforma **Hojii Scan** digitaliza hojas de vida mediante PDF, imágenes co
 
 ### Visión de Producto y User Story Mapping
 
-- **Miro:** [Enlace](https://miro.com/welcomeonboard/...)
+- **Miro:** [Enlace](https://miro.com/welcomeonboard/MTNVUFlkUVRxdXhXM1FoY1RVa0tXZDlOcjZleS9VcDZjMWxyRUhhZFVQTXRuRElra2tad0pGM3NYMUhXdml4T0VqQ2ViNEV4WXgwNjRVSjNvbEJtczhOTE5hQVhZUWJidzNkWEx2VWdyRGQ2U0ptelo1Yk5IdU52SFpKM0lKVVlNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=559505360018)
 
 ### Backlog de Producto y Sprint Backlog
 
@@ -110,7 +110,7 @@ Captura de pantalla de las 20 historias de usuario.
 
 ## Sketches Iniciales
 
-- **Figma:** [Ver diseño](https://www.figma.com/design/...)
+- **Figma:** [Ver diseño](https://www.figma.com/design/yt7Tzxfv2582Y8ci4dPi79/Hojii-Scan?node-id=0-1&m=dev&t=88GnpbmCoal0DasH-1)
 
 ## Pruebas de Aceptación
 
@@ -124,11 +124,11 @@ Captura de pantalla de las 20 historias de usuario.
 
 ## Diagrama de Alto Nivel
 
-(Aquí se insertará el diagrama cuando esté disponible.)
+![image](https://github.com/user-attachments/assets/80b0e0ed-1ba5-4947-8732-39c8bfd96a0f)
 
 ## Matriz de Solución
 
-(Aquí se insertará la matriz cuando esté disponible.)
+![image](https://github.com/user-attachments/assets/20983f10-b6be-40a2-95b0-d71912fd8b1b)
 
 ## Referencias y Fuentes
 
