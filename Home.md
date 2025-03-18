@@ -14,13 +14,7 @@
 
 ### Sprint 1
 1. [Team Members](Team-Members)
-2. [Product Vision Board](Product-Vision-Board)
-3. [Information Gathering](Information-Gathering)
-4. [Requirements Priorization](Requirements-Priorization)
-5. [Project References](Project-References)
-6. [Functional Requirements](Functional-Requirements)
-7. [Domain Model](Domain-Model)
-8. [Elevator Pitch](Elevator-Pitch)
+
 
 ## Diagramas
-
+- [MockUp-Figma ]()
