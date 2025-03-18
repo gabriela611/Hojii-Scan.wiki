@@ -17,4 +17,6 @@
 
 
 ## Diagramas
-- [MockUp-Figma ]()
+- [MockUp-Figma ](https://www.figma.com/design/yt7Tzxfv2582Y8ci4dPi79/Hojii-Scan?node-id=0-1&m=dev&t=88GnpbmCoal0DasH-1)
+- [Miro](https://miro.com/welcomeonboard/MTNVUFlkUVRxdXhXM1FoY1RVa0tXZDlOcjZleS9VcDZjMWxyRUhhZFVQTXRuRElra2tad0pGM3NYMUhXdml4T0VqQ2ViNEV4WXgwNjRVSjNvbEJtczhOTE5hQVhZUWJidzNkWEx2VWdyRGQ2U0ptelo1Yk5IdU52SFpKM0lKVVlNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=559505360018)
+
