@@ -17,4 +17,3 @@ Uno de los principales problemas que hemos identificado es la falta de comunicac
 
 Otro problema recurrente es que, en algunas ocasiones, no actualizamos los diagramas correctamente cuando realizamos cambios en la arquitectura. Esto puede generar confusión y dificultar el desarrollo futuro del proyecto. Es esencial que cada modificación importante se refleje en la documentación del sistema para mantener una arquitectura coherente y bien estructurada.
 
-En conclusión, debemos seguir organizados y aprovechar nuestras reuniones grupales al máximo, mejorar la estructura de las hojas de vida en la plataforma, optimizar el rendimiento del sistema y reforzar la comunicación interna para evitar errores en la documentación y la arquitectura del proyecto.
