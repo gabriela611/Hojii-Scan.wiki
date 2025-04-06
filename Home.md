@@ -19,6 +19,9 @@
 - [Weekly 6: ](Weekly-6)
 - [Weekly 7: ](Weekly-7)
 - [Weekly 8: ](Weekly-8)
+- [Weekly 9: ](Weekly-9)
+- [Weekly 10: ](Weekly-10)
+
 
 ## Retrospective
 - [Retrospective 1: ](Retrospective-1)
