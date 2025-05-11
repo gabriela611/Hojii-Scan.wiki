@@ -26,7 +26,7 @@
 - [Weekly 12: ](Weekly-12)
 - [Weekly 13: ](Weekly-13)
 - [Weekly 14: ](Weekly-14)
-- [Weekly 15: ](Weekly-15)
+
 
 
 ## Retrospective
